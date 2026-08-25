@@ -1,0 +1,15 @@
+# Abaikan semua file dan folder
+*
+
+# Jangan abaikan folder (supaya Git bisa membaca strukturnya jika ada)
+!*/
+
+# File-file yang BOLEH di-upload (whitelist)
+!email-scaper.py
+!proxy
+!proxy.txt
+!requirements.txt
+!script.png
+
+# Jangan abaikan file .gitignore ini sendiri
+!.gitignore
