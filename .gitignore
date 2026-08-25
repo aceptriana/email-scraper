@@ -10,6 +10,7 @@
 !proxy.txt
 !requirements.txt
 !script.png
+!README.md
 
 # Jangan abaikan file .gitignore ini sendiri
 !.gitignore
